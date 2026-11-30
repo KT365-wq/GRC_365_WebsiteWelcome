@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Welcome Page</title>
+<style>
+	@font-face {
+		font-family: Spectral;
+		src: url("Spectral-Regular.ttf")
+	}@font-face {
+		font-family: OrangeSlice;
+		src: url("Everything Rhymes with Orange.ttf")
+	}body {
+		background: whitesmoke;
+	} #page {
+		width: 928px;
+		height:1224px;
+		background: white;
+		margin: 0 auto;
+		//padding: 48px;
+		boarder: 1px solid darkgrey;
+		box-shadow: 2px 3px 6px darkgrey;
+	}  ul {
+		width: 800px;
+		height: 50px;
+		// background: lightblue;
+		margin: 36px auto;
+		display: grid;
+		grid-template: auto / repeat(6,auto);
+	} li {
+		list-style: none;
+		font: 12pt/3em Helvetica, Arial, sans-serif;
+		text-align: center;
+		background: #e5d8b6;
+		border-radius: 12px;
+		margin: 3px;
+	} a {
+		text-decoration: none;
+		color: black;
+	} a li:hover {
+		background:  #d9b6df;
+		transition: background 1s;
+	}h1 {
+		text-align: center;
+		font-family: OrangeSlice;
+		font-size: 35pt;
+	}.star_image {
+		float: right;
+		margin: 0px 50px 0px 0px;
+		width: 75pt;
+		
+	} #banner-img{
+		width: 100%;
+	}
+	
+</style>
+</head>
+
+<body>
+	<div id="page">
+		<img id="banner-img" src="hello banner  offical.jpg" />
+	<ul>
+			<li>Home</li>
+			<a href="https://kt365-wq.github.io/GRC_365_PortfolioWebsite/PortfolioWebsite.html"><li>Portolio</li></a>
+			<a href="https://kt365-wq.github.io/GRC_365_WebsiteVideo/Video.html"><li>Video</li></a>
+			<a href="https://kt365-wq.github.io/GRC_365_Grid_Page/Grid.html"><li>Grid</li></a>
+			<a href="https://kt365-wq.github.io/GRC_365_Animation_Page/Animation.html"><li>Animation</li></a>
+			<a href="https://kt365-wq.github.io/GRC_365_Tables/Tables.html"><li>Table</li></a>
+		</ul>
+		<h1>Welcome!</h1>
+	<p>Enjoy your stay!</p>
+
+		<br>
+		
+		<img class="star_image" src="stars.png" />
+	</div>
+</body>
+</html>
